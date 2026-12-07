@@ -1,0 +1,10 @@
+{
+  "name": "NEON HARBOR: Palm City Stories",
+  "short_name": "NEON HARBOR",
+  "description": "A tropical open-world crime adventure.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07131d",
+  "theme_color": "#07131d",
+  "orientation": "landscape"
+}
